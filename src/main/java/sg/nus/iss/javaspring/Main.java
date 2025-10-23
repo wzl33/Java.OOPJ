@@ -4,13 +4,14 @@ package sg.nus.iss.javaspring;
 // 点击装订区域中的 <icon src="AllIcons.Actions.Execute"/> 图标。
 public class Main {
     public static void main(String[] args) {
-    int[]arr = {4,6,8,-2,4,-1,5,-10,2,1};
-    IntList list=new IntList(arr);
-    list.print();
-    System.out.println(list.getMean());
-    list.removeFront(2);
-    list.print();
-    list.removeBack(3);
-    list.print();
+    Adder adder = new Adder();
+    System.out.println("Adding two integers");
+    System.out.println("After adding: "+adder.add(1, 2));
+    System.out.println("Concatenating two Strings");
+    System.out.println("After Concatenating: "+adder.add("Hello","World"));
+    Color red=new Color("red");
+    Color blue=new Color("blue");
+    Color mixed=adder.add(red,blue);
+    System.out.println("After Mixed: "+mixed.getColor());
     }
 }
