@@ -12,6 +12,7 @@ public class ATM {
             if(withdraw>balance){
                 throw new IllegalArgumentException();
             }
+
             balance=balance-withdraw;
             System.out.println("Withdrawal successful! Remaining balance: "+balance);
         }
